@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -qo SpamBlocker_v4.zip
+      - run: unzip -qo SpamBlocker_v5.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
